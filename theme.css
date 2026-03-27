@@ -1,0 +1,52 @@
+ :root{
+  /*  bg colors*/
+  --bg-primary-color:rgb(17, 17, 17);
+  --bg-secondary-color:rgb(34, 34, 34);
+  --bg-active-color:rgb(233, 233, 233);
+  --bg-danger-color:rgb(204, 26, 26);
+  --bg-success-color:rgb(30, 167, 30);
+   
+  /*  text colors*/
+  --text-primary-color:rgb(255, 255, 255);
+  --text-secondary-color:rgb(200, 200, 200);
+  --text-tertiary-color:rgb(150, 150, 150);
+  --text-active-color:rgb(24, 24, 24);
+   
+
+   /* padding */
+   --padding-sm:0.5rem;
+   --padding-md:1rem;
+   --padding-l:1.5rem;
+   --padding-xl:2rem;
+   --padding-xxl:3rem;
+   /* gutter */
+   --gutter-sm:0.5rem;
+   --gutter-md:1rem;
+   --gutter-l:1.5rem;
+   --gutter-xl:2rem;
+   --gutter-xxl:3rem;
+
+   /* margin */
+
+    --margin-sm:0.5rem;
+   --margin-md:1rem;
+   --margin-l:1.5rem;
+   --margin-xl:2rem;
+   --margin-xxl:3rem;
+
+   /* font size */
+
+    --fontsize-sm:0.875rem;
+   --fontsize-md:1rem;
+   --fontsize-l:1.125rem;
+   --fontsize-xl:25rem;
+   --fontsize-xxl:1.5rem;
+
+   /* orderradius */
+
+    --border-radius-sm:0.2rem;
+   --border-radius-md:0.25rem;
+   --border-radius-l:0.3rem;
+   --border-radius-xl:0.4rem;
+   --border-radius-xxl:0.5rem;
+ }
